@@ -1,0 +1,30 @@
+apiVersion: backstage.io/v1alpha1
+kind: ProofOfConcept
+metadata:
+  name: test-fastapi-demo
+  title: Test Fastapi Demo
+  description: Proof of concept for test-fastapi-demo
+  annotations:
+    github.com/project-slug: sf34gsd/test-fastapi-demo
+    poc.liven.ai/docker-image: gcr.io/deeplearning2-178817/test-fastapi-demo:latest
+  tags:
+    - poc
+    - experimental
+  links:
+    - url: https://github.com/sf34gsd/test-fastapi-demo
+      title: GitHub Repository
+      icon: github
+spec:
+  type: api
+  lifecycle: experimental
+  owner: ai-labs
+  repository: https://github.com/sf34gsd/test-fastapi-demo
+  dockerImage: gcr.io/deeplearning2-178817/test-fastapi-demo:latest
+  deploymentStatus: stopped
+  infrastructure:
+    provider: cloudrun
+    region: us-central1
+    serviceName: test-fastapi-demo
+    resources:
+      cpu: 1
+      memory: 512Mi
